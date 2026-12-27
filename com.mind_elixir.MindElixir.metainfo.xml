@@ -53,6 +53,17 @@
   </branding>
 
   <releases>
+    <release version="1.13.0" date="2026-12-27">
+      <description>
+        <p>Features and improvements in v1.13.0:</p>
+        <ul>
+          <li>Downward Layout Direction: Organize mind maps in a top-down tree layout alongside left, right, and both-sides directions, with matching branch styles and global direction settings</li>
+          <li>Full Emoji Picker: Replaced basic progress icons with a full searchable emoji picker for expressive node icons</li>
+          <li>Redesigned Onboarding &amp; Interactive Tutorial: Full-screen onboarding flow with step navigation, expanded tutorial covering node tags, and multi-language localization</li>
+          <li>MCP Connection Status &amp; Settings Redesign: Live MCP server connection status on desktop, refreshed settings layout, and polished keyboard navigation</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.12.0" date="2026-11-20">
       <description>
         <p>Features and improvements in v1.12.0:</p>
