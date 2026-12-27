@@ -47,6 +47,6 @@ modules:
         path: mind-elixir-wrapper.sh
 
       - type: file
-        url: https://github.com/SSShooter/Mind-Elixir-App-Release/releases/download/v1.12.0/Mind.Elixir_1.12.0_amd64.deb
-        sha256: 5f5551dcd7e8168702f54ae8d08c9b1b32baaf83917aa772b5b227898170385d
+        url: https://github.com/SSShooter/Mind-Elixir-App-Release/releases/download/v1.13.0/Mind.Elixir_1.13.0_amd64.deb
+        sha256: b85d5aded1103c2a146979fcb36998654cc1df67a5b0dd0a497babb3cbec17b1
         only-arches: [x86_64]
